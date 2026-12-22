@@ -1,0 +1,20 @@
+Returns | Unused items qualify for a refund within 14 days of delivery. Keep the original packaging and invoice.
+Refund timing | Approved refunds reach the original payment method in 5 to 7 business days.
+Damaged orders | Report damaged items within 48 hours of delivery and attach two photos.
+Exchanges | Size exchanges are free once per order, subject to stock availability.
+Shipping | Standard shipping is free for orders above ₹999. Smaller orders incur a ₹65 shipping fee.
+Express delivery | Express delivery costs ₹150 and takes two working days in supported cities.
+Cancellation | Cancel an order before dispatch from the Orders page. After dispatch, use the returns process.
+Gift cards | Gift cards expire 12 months after issue and cannot be redeemed for cash.
+Warranty | Electronics carry a 12-month warranty for manufacturing defects. Accidental damage is excluded.
+Pickup | A courier makes two pickup attempts before closing a return request.
+Subscriptions | Pause a subscription for up to 60 days from Account settings.
+Renewal | Annual plans renew automatically unless disabled at least 24 hours before renewal.
+Account deletion | Deleting an account requires email verification and a 30-day waiting period.
+Invoices | Download a tax invoice from the order history page after shipment.
+Store credit | Store credit expires after 90 days and cannot be transferred.
+Loyalty points | Earn one loyalty point per ₹100 spent. Points expire after 180 days.
+International orders | International deliveries take 10 to 15 working days. Import duties are paid by the recipient.
+Bulk orders | A bulk discount starts at 25 units of the same product.
+Address changes | Edit the delivery address before packing starts using the order details screen.
+Support | Live chat operates from 9 am to 6 pm on weekdays.
